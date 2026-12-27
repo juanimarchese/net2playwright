@@ -18,11 +18,11 @@ Net2Playwright captures JSON API responses directly inside Chrome DevTools and t
 ## Permissions Justification
 - `storage`: Stores the user's Pro license activation state locally in the browser.
 - `clipboardWrite`: Allows one-click copying of generated Playwright tests and Zod schemas to the clipboard.
-- `host_permissions` (`https://api.lemonsqueezy.com/*`): Used strictly to activate and validate optional Pro license keys via the Lemon Squeezy License API.
+- `host_permissions` (`https://api.polar.sh/*`): Used strictly to activate and validate optional Pro license keys via the Polar License Keys API.
 
 ## Privacy & Data Use
 - All network inspection and code generation runs 100% locally in the user's browser.
-- No browsing history, API payloads, or personal data are transmitted to external servers. Only an optional license key is sent to `api.lemonsqueezy.com` when the user activates Pro.
+- No browsing history, API payloads, or personal data are transmitted to external servers. Only an optional license key is sent to `api.polar.sh` when the user activates Pro.
 
 ## Version History
 - `1.0.0` (2026-12-27): Initial release with DevTools network capture, Playwright `.spec.ts` generator, Zod `.schema.ts` inference, and Popup HAR/JSON mode.

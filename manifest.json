@@ -23,6 +23,6 @@
     "clipboardWrite"
   ],
   "host_permissions": [
-    "https://api.lemonsqueezy.com/*"
+    "https://api.polar.sh/*"
   ]
 }
