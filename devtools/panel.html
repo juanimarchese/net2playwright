@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Net2Playwright Panel</title>
+  <link rel="stylesheet" href="panel.css" />
+</head>
+<body>
+  <header class="toolbar">
+    <div class="brand">
+      <span class="dot" id="recordDot"></span>
+      <strong>Net2Playwright</strong>
+      <span id="planBadge" class="plan-badge">FREE (2 max)</span>
+    </div>
+    <div class="controls">
+      <button id="toggleRecordBtn" class="btn btn-primary" type="button">Pause</button>
+      <button id="loadDemoBtn" class="btn" type="button">Load Demo</button>
+      <button id="clearBtn" class="btn" type="button">Clear</button>
+      <input id="filterInput" class="input" type="search" placeholder="Filter URL or method..." />
+      <button id="upgradeBtn" class="btn btn-pro" type="button">Activate Pro</button>
+    </div>
+  </header>
+
+  <section id="licenseBar" class="license-bar hidden">
+    <span>Unlock unlimited endpoints, file downloads &amp; POST request schemas:</span>
+    <input id="licenseKeyInput" class="input" type="text" placeholder="Paste Lemon Squeezy License Key..." />
+    <button id="activateLicenseBtn" class="btn btn-primary" type="button">Activate</button>
+    <a id="buyProLink" class="btn btn-pro" target="_blank" rel="noopener noreferrer">Get Pro ($12/mo)</a>
+    <span id="licenseMsg" class="license-msg"></span>
+  </section>
+
+  <main class="workspace">
+    <section class="pane pane-left">
+      <div class="pane-header">
+        <span>Captured JSON Requests (<span id="reqCount">0</span>)</span>
+        <button id="selectAllBtn" class="btn-link" type="button">Toggle all</button>
+      </div>
+      <ul id="requestList" class="request-list"></ul>
+    </section>
+
+    <section class="pane pane-right">
+      <div class="pane-header">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-tab="playwright" type="button">Playwright (.spec.ts)</button>
+          <button class="tab" data-tab="zod" type="button">Zod Schemas (.schema.ts)</button>
+          <button class="tab" data-tab="json" type="button">Mock JSON</button>
+        </div>
+        <div class="actions">
+          <button id="copyBtn" class="btn" type="button">Copy</button>
+          <button id="downloadBtn" class="btn btn-primary" type="button">Download</button>
+        </div>
+      </div>
+      <pre id="codeOutput" class="code-output"></pre>
+    </section>
+  </main>
+
+  <script type="module" src="panel.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Net2Playwright — E2E & Zod Generator",
+  "version": "1.0.0",
+  "description": "Capture browser API traffic and generate Playwright tests with page.route() mocks and TypeScript Zod schemas in one click.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Net2Playwright",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "devtools_page": "devtools/devtools.html",
+  "permissions": [
+    "storage",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "https://api.lemonsqueezy.com/*"
+  ]
+}

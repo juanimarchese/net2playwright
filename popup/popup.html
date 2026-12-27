@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Net2Playwright</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Net2Playwright</h1>
+    <span class="badge">MV3</span>
+  </header>
+
+  <p class="hint">
+    For live API capture, open <strong>DevTools (F12) &rarr; Net2Playwright</strong> tab.
+    Or paste JSON / HAR below for instant generation:
+  </p>
+
+  <textarea id="inputArea" class="textarea" placeholder='Paste JSON response or HAR 1.2 JSON here...'></textarea>
+
+  <div class="row">
+    <button id="genPlaywrightBtn" class="btn btn-primary" type="button">Playwright Spec</button>
+    <button id="genZodBtn" class="btn" type="button">Zod Schema</button>
+    <button id="copyOutBtn" class="btn" type="button">Copy</button>
+  </div>
+
+  <pre id="outputArea" class="output"></pre>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
